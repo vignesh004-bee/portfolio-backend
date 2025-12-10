@@ -7,12 +7,8 @@ const app = express();
 
 // Middleware - Updated CORS for production
 app.use(cors({
-    origin: [
-        'https://vignesh004-bee.github.io',
-        'http://localhost:5173',
-        'http://localhost:3000'
-    ],
-    credentials: true,
+    origin: '*',  // Temporarily allow all origins
+    credentials: false,  // Changed to false when using '*'
     methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization']
 }));
